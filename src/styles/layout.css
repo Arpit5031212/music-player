@@ -1,0 +1,7 @@
+.sidebar-div {
+    right: 0;
+    position: absolute;
+    width: 15%;
+    min-width: 200px;
+    top: 60px;
+}
